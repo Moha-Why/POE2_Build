@@ -2,6 +2,8 @@
 
 *Huntress / Ritualist. Every element hits at −200% enemy resistance. Built and measured in Path of Building (PoE2 fork, Dec 2 2026 data) in a headless runner. Not tested in game.*
 
+> **Update, 5 Dec:** the tree passes through an empty jewel socket (node 32763). One ordinary Emerald (spear damage, elemental damage, attack crit chance, attack speed) takes Lightning Spear from 2.68M to 2.88M, and mana still sustains. Use [`variants/pob-code-with-jewel.txt`](variants/pob-code-with-jewel.txt). The comparisons with the meta Gemling and high-end Lightning Spear builds, the mirror-tier model (5.9M) and the verdict are in [RESULTS.md](RESULTS.md).
+
 ## TL;DR
 
 - **Doryani's Prototype** gives enemies in your Presence the same Lightning Resistance as you. You drive yours to the **−200% floor** with three Ventor's Gambles. Doryani's also stops your own lightning resistance from mattering when you take damage, so the −200% never hurts you.
@@ -203,6 +205,9 @@ Only weapon set 1 is used: the spear plus Sacred Flame. Weapon-set passive point
 - `pob-code.txt` — final build (import in Path of Building PoE2).
 - `pob-code-stage1.txt` — before Sacred Flame and Garukhan's Resolve.
 - `prismatic-doryani-ritualist.xml`, `stage1-before-sacred-flame.xml` — the same builds as XML.
+- `variants/pob-code-with-jewel.txt` — final build plus an Emerald in the empty socket (recommended).
+- `variants/pob-code-mirror-tier-model.txt` — perfect-roll, level 100 model. Mana doesn't sustain; see RESULTS.md.
+- `RESULTS.md` — all measured numbers, comparisons, verdict and open questions.
 
 ## Sources
 
