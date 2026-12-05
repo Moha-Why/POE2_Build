@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding2>
+<Build level="95" targetVersion="0_1" className="Huntress" ascendClassName="Ritualist" mainSocketGroup="1" characterLevelAutoMode="false" viewMode="TREE"/>
+<Tree activeSpec="1">
+<Spec title="Prismatic Doryani Ritualist - Stage 1" treeVersion="0_5" classId="8" ascendClassId="3" classInternalId="8" ascendancyInternalId="Huntress3" secondaryAscendClassId="0" nodes="2582,3223,4157,4378,4709,4850,5257,5703,6330,6772,7068,7405,8569,9227,9240,10265,11672,11776,12253,12611,13407,13419,13542,14262,14267,14658,14958,15207,15301,15775,16367,16460,17058,17548,17589,18548,18818,18910,21225,21314,21336,21540,21746,21779,23040,23764,24287,24647,24786,26598,27658,27705,28044,28835,28859,28992,29517,29959,30808,31950,32301,32701,32763,33729,34015,34168,34785,35223,35234,35503,35660,35696,36085,36365,36677,37046,38338,38369,38493,38537,39369,40760,40783,41017,43691,43877,44204,44932,45012,45382,45712,47177,48116,48773,49220,50277,50459,50701,50912,51522,53150,53265,54983,54984,55088,55507,55621,55680,56045,56265,56493,56651,56847,57204,58149,58329,60034,60362,60505,60692,61112,61196,62804,62984,64064,64462,65009,65393" masteryEffects="">
+<Sockets></Sockets>
+<Overrides><AttributeOverride strNodes="61196,65009" dexNodes="24786,26598,27705,29517,30808,31950,32701,34015,35696,40783,41017,43691,47177,48116,48773,54984,56045,58329,60505" intNodes="2582,6772,8569,11672,12253,14262,14267,14658,15775,16460,21746,24287,24647"/></Overrides>
+</Spec>
+</Tree>
+<Skills activeSkillSet="1" defaultGemLevel="normalMaximum" defaultGemQuality="0" sortGemsByDPS="true" showSupportGemTypes="ALL" sortGemsByDPSField="CombinedDPS" showLegacyGems="false">
+<SkillSet id="1" title="Prismatic Doryani Ritualist - Stage 1">
+<Skill enabled="true" includeInFullDPS="true" label="Lightning Spear - main (map + boss)" set1="true" set2="false" mainActiveSkill="1" mainActiveSkillCalcs="1"><Gem nameSpec="Lightning Spear" skillId="LightningSpearPlayer" gemId="Metadata/Items/Gems/SkillGemLightningSpear" variantId="LightningSpear" level="20" quality="20" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Elemental Focus" skillId="SupportElementalFocusPlayer" gemId="Metadata/Items/Gems/SupportGemElementalFocus" variantId="ElementalFocusSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Elemental Armament II" skillId="SupportElementalArmamentPlayerTwo" gemId="Metadata/Items/Gems/SupportGemPrimalArmamentTwo" variantId="ElementalArmamentSupportTwo" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Rising Tempest" skillId="SupportTempestuousTempoPlayer" gemId="Metadata/Items/Gems/SupportGemRisingTempest" variantId="TempestuousTempoSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Deliberation" skillId="SupportDeliberationPlayer" gemId="Metadata/Items/Gem/SupportGemDeliberation" variantId="DeliberationSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Oisin&#x27;s Oath" skillId="SupportOisinsOathPlayer" gemId="Metadata/Items/Gems/SupportGemOisinsOath" variantId="OisinsOathSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/></Skill><Skill enabled="true" includeInFullDPS="false" label="Glacial Lance - cold hit for Rising Tempest / Trinity, boss weave" set1="true" set2="false" mainActiveSkill="1" mainActiveSkillCalcs="1"><Gem nameSpec="Glacial Lance" skillId="GlacialLancePlayer" gemId="Metadata/Items/Gems/SkillGemGlacialLance" variantId="GlacialLance" level="20" quality="20" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Inexorable Critical I" skillId="SupportInevitableCriticalsPlayer" gemId="Metadata/Items/Gems/SupportGemInevitableCritical" variantId="InevitableCriticalsSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" gemId="Metadata/Items/Gems/SupportGemCloseCombatTwo" variantId="CloseCombatSupportTwo" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Supercritical" skillId="SupportIncreasedCriticalDamagePlayer" gemId="Metadata/Items/Gems/SupportGemSupercritical" variantId="IncreasedCriticalDamageSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SupportGemMartialTempo" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/></Skill><Skill enabled="true" includeInFullDPS="false" label="Explosive Spear - fire hit for Rising Tempest / Trinity" set1="true" set2="false" mainActiveSkill="1" mainActiveSkillCalcs="1"><Gem nameSpec="Explosive Spear" skillId="ExplosiveSpearPlayer" gemId="Metadata/Items/Gem/SkillGemExplosiveSpear" variantId="ExplosiveSpear" level="20" quality="20" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Heightened Accuracy I" skillId="SupportHeightenedAccuracyPlayer" gemId="Metadata/Items/Gems/SupportGemBullseye" variantId="HeightenedAccuracySupport" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/><Gem nameSpec="Pinpoint Critical" skillId="SupportPinpointCriticalPlayer" gemId="Metadata/Items/Gems/SupportGemPinpointCritical" variantId="PinpointCritical" level="1" quality="0" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/></Skill><Skill enabled="true" includeInFullDPS="false" label="Herald of Thunder" set1="true" set2="false" mainActiveSkill="1" mainActiveSkillCalcs="1"><Gem nameSpec="Herald of Thunder" skillId="HeraldOfThunderPlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfThunder" variantId="HeraldOfThunder" level="20" quality="20" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/></Skill><Skill enabled="true" includeInFullDPS="false" label="Herald of Ice" set1="true" set2="false" mainActiveSkill="1" mainActiveSkillCalcs="1"><Gem nameSpec="Herald of Ice" skillId="HeraldOfIcePlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfIce" variantId="HeraldOfIce" level="20" quality="20" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/></Skill><Skill enabled="true" includeInFullDPS="false" label="Trinity" set1="true" set2="false" mainActiveSkill="1" mainActiveSkillCalcs="1"><Gem nameSpec="Trinity" skillId="TrinityPlayer" gemId="Metadata/Items/Gem/SkillGemTrinity" variantId="Trinity" level="20" quality="20" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/></Skill><Skill enabled="true" includeInFullDPS="false" label="Elemental Conflux" set1="true" set2="false" mainActiveSkill="1" mainActiveSkillCalcs="1"><Gem nameSpec="Elemental Conflux" skillId="ElementalConfluxPlayer" gemId="Metadata/Items/Gem/SkillGemElementalConflux" variantId="ElementalConflux" level="20" quality="20" enabled="true" enableGlobal1="true" enableGlobal2="false" count="1"/></Skill>
+</SkillSet>
+</Skills>
+<Items activeItemSet="1" useSecondWeaponSet="false">
+<Item id="1">Rarity: RARE
+Storm Pike
+Flying Spear
+Quality: 20
+Sockets: S S
+Rune: Perfect Storm Rune
+Rune: Perfect Storm Rune
+Implicits: 1
+30% increased Projectile Speed with this Weapon
+Adds 3 to 140 Lightning Damage
+Adds 45 to 70 Fire Damage
++3.6% to Critical Hit Chance
+18% increased Attack Speed
++2 to Level of all Projectile Skills</Item><Item id="2">Rarity: RARE
+Ember Rod
+Shrine Sceptre
+Implicits: 1
+Grants Skill: Level 20 Purity of Fire</Item><Item id="3">Rarity: UNIQUE
+Doryani's Prototype
+Scale Mail
+Quality: 20
+Sockets: S S
+Rune: Perfect Body Rune
+Rune: Perfect Body Rune
+Implicits: 0
+90% increased Armour and Evasion
++75 to maximum Life
++100% of Armour also applies to Lightning Damage
+Enemies in your Presence have Lightning Resistance equal to yours
+Lightning Resistance does not affect Lightning damage taken</Item><Item id="4">Rarity: RARE
+Storm Crown
+Gladiatorial Helm
+Quality: 20
+Sockets: S
+Rune: Perfect Body Rune
+Implicits: 0
++165 to maximum Life
+90% increased Armour and Evasion
++480 to Accuracy Rating
+32% increased Critical Hit Chance
++40% to Cold Resistance
++34 to Intelligence</Item><Item id="5">Rarity: UNIQUE
+Rondel of Fragility
+Lunar Amulet
+Implicits: 1
++25 to maximum Energy Shield
+25% increased Skill Speed
+25% increased Critical Hit Chance
+-30% to all Elemental Resistances
+40% increased Damage</Item><Item id="6">Rarity: UNIQUE
+Ventor's Gamble
+Gold Ring
+Implicits: 1
+10% increased Rarity of Items found
++65 to maximum Life
++14 to Spirit
+10% reduced Rarity of Items found
++35% to Fire Resistance
++30% to Cold Resistance
+-34% to Lightning Resistance</Item><Item id="7">Rarity: UNIQUE
+Ventor's Gamble
+Gold Ring
+Implicits: 1
+10% increased Rarity of Items found
++60 to maximum Life
++12 to Spirit
+10% reduced Rarity of Items found
++28% to Fire Resistance
++35% to Cold Resistance
+-31% to Lightning Resistance</Item><Item id="8">Rarity: UNIQUE
+Ventor's Gamble
+Gold Ring
+Implicits: 1
+10% increased Rarity of Items found
++55 to maximum Life
++15 to Spirit
+10% reduced Rarity of Items found
++30% to Fire Resistance
++27% to Cold Resistance
+-29% to Lightning Resistance</Item><Item id="9">Rarity: RARE
+Doom Grip
+Blacksteel Gauntlets
+Quality: 20
+Sockets: S
+Rune: Perfect Body Rune
+Implicits: 0
++135 to maximum Life
+Adds 27 to 41 Fire damage to Attacks
+Adds 2 to 66 Lightning damage to Attacks
+15% increased Attack Speed
++38% to Fire Resistance
+Leech 8.5% of Physical Attack Damage as Mana</Item><Item id="10">Rarity: RARE
+Gale Stride
+Blacksteel Sabatons
+Quality: 20
+Sockets: S
+Rune: Perfect Body Rune
+Implicits: 0
+35% increased Movement Speed
++135 to maximum Life
+90% increased Armour and Evasion
++40% to Cold Resistance
++33 to Intelligence
++30 to Dexterity</Item><Item id="11">Rarity: RARE
+Stormband
+Plate Belt
+Implicits: 2
++160 to Armour
+Has 2 Charm Slots
++160 to maximum Life
++43% to Fire Resistance
++35 to Strength
++25% to Chaos Resistance
+26 Life Regeneration per second</Item><Item id="12">Rarity: MAGIC
+Ultimate Life Flask
+Quality: 20
+Implicits: 0</Item><Item id="13">Rarity: MAGIC
+Ultimate Mana Flask
+Quality: 20
+Implicits: 0</Item><Item id="14">Rarity: UNIQUE
+The Black Cat
+Grounding Charm
+Implicits: 0
+Used when you become Shocked
+15% increased Duration
+Lightning Damage of Enemies Hitting you is Unlucky during effect</Item><Item id="15">Rarity: MAGIC
+Thawing Charm
+Quality: 20
+Implicits: 0</Item>
+<ItemSet id="1" title="Prismatic Doryani Ritualist - Stage 1" useSecondWeaponSet="false">
+<Slot name="Weapon 1" itemId="1"/><Slot name="Weapon 2" itemId="2"/><Slot name="Body Armour" itemId="3"/><Slot name="Helmet" itemId="4"/><Slot name="Amulet" itemId="5"/><Slot name="Ring 1" itemId="6"/><Slot name="Ring 2" itemId="7"/><Slot name="Ring 3" itemId="8"/><Slot name="Gloves" itemId="9"/><Slot name="Boots" itemId="10"/><Slot name="Belt" itemId="11"/><Slot name="Flask 1" itemId="12"/><Slot name="Flask 2" itemId="13"/><Slot name="Charm 1" itemId="14"/><Slot name="Charm 2" itemId="15"/>
+</ItemSet>
+</Items>
+<Config>
+<Input name="enemyIsBoss" string="Pinnacle"/><Input name="conditionEnemyShocked" boolean="true"/><Input name="conditionShockedEnemyRecently" boolean="true"/><Input name="conditionEnemyChilled" boolean="true"/><Input name="conditionChilledEnemyRecently" boolean="true"/><Input name="conditionEnemyIgnited" boolean="true"/><Input name="conditionIgnitedEnemyRecently" boolean="true"/><Input name="conditionUsingFlask" boolean="true"/><Input name="conditionCritRecently" boolean="true"/><Input name="conditionEnemyInPresence" boolean="true"/><Input name="conditionEnemyHasOpenWeakness" boolean="false"/><Input name="conditionOpenWeaknessEnemyPresence" boolean="false"/><Input name="risingTempestLightning" boolean="true"/><Input name="risingTempestCold" boolean="true"/><Input name="risingTempestFire" boolean="true"/><Input name="configResonanceCount" number="300"/>
+</Config>
+<Notes>PRISMATIC DORYANI RITUALIST - STAGE 1 (before Sacred Flame / Garukhan's Resolve) - Lightning Spear with every element at -200% resistance
+
+ENGINE
+- Doryani's Prototype: enemies in your Presence have Lightning Resistance equal to yours.
+- Your lightning res is pushed to the -200% floor: -60 endgame +10 quest -20 (Ritualist "Reduced Resistances") -117 (3x Ventor's Gamble, x1.25 from Mystic Attunement) -37.5 (Rondel of Fragility).
+- Sacred Flame (off-hand): enemies in your Presence resist ALL elemental damage based on their lowest resistance -&gt; fire and cold also hit at -200%.
+- Lightning res does not affect lightning damage you take (Doryani), so the -200% never hurts you. Fire/cold stay capped through Ventor's rolls.
+- NEVER use Rakiata's Flow (inverts -200% to +200%), and penetration does nothing below 0%.
+
+ROTATION
+- Maps: Lightning Spear spam, stay close (engine only works inside your 4 m Presence).
+- Bosses: Glacial Lance -&gt; Explosive Spear -&gt; Lightning Spear spam; re-weave GL/ES every ~3 s to keep Rising Tempest (3 elements) and Trinity affinity up.
+
+CONFIG ASSUMPTIONS (main numbers)
+- Pinnacle boss, Trinity 300 affinity, Rising Tempest 3 elements, enemy shocked/chilled/ignited, flask up.
+- Corrupted Lifeforce (15% more vs Blood Boil) is NOT counted by PoB (unsupported text) - real damage is ~15% higher.
+
+STAGE 1: rare Shrine Sceptre (Spirit only), Elemental Focus instead of Garukhan's Resolve, cheaper spear. Only lightning is at -200%; fire/cold hit normal resistances until you get Sacred Flame.
+</Notes>
+</PathOfBuilding2>
